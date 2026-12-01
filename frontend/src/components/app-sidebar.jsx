@@ -1,7 +1,4 @@
 
-import * as React from "react"
-
-// Iconos de GymControl
 import {
   DumbbellIcon,
   LayoutDashboardIcon,
@@ -10,29 +7,20 @@ import {
   ChartBarIcon,
 } from "lucide-react"
 
-// Componentes de la plantilla shadcn/ui
+// Navegación principal de GymControl
 import { NavMain } from "@/components/nav-main"
-import { NavUser } from "@/components/nav-user"
 
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarHeader,
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
 
-// Configuración del menú y usuario provisional
+// Secciones disponibles en GymControl
 const data = {
-  user: {
-    name: "GymControl",
-    email: "usuario@ejemplo.com",
-    avatar: "",
-  },
-
-  // Rutas de navegación de GymControl
   navMain: [
     {
       title: "Inicio",
@@ -57,11 +45,11 @@ const data = {
   ],
 }
 
-// Menú lateral principal
+// Menú lateral de GymControl
 export function AppSidebar({ ...props }) {
   return (
     <Sidebar collapsible="offcanvas" {...props}>
-      {/* Encabezado de GymControl */}
+      {/* Identidad de GymControl */}
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
@@ -70,6 +58,7 @@ export function AppSidebar({ ...props }) {
               render={<a href="#inicio" />}
             >
               <DumbbellIcon className="size-5!" />
+
               <span className="text-base font-semibold">
                 GymControl
               </span>
@@ -78,15 +67,10 @@ export function AppSidebar({ ...props }) {
         </SidebarMenu>
       </SidebarHeader>
 
-      {/* Navegación principal */}
+      {/* Navegación */}
       <SidebarContent>
         <NavMain items={data.navMain} />
       </SidebarContent>
-
-      {/* Usuario provisional */}
-      <SidebarFooter>
-        <NavUser user={data.user} />
-      </SidebarFooter>
     </Sidebar>
   )
 }
