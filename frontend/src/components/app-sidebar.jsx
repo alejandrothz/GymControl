@@ -7,7 +7,7 @@ import {
   ChartBarIcon,
 } from "lucide-react"
 
-// Navegación principal de GymControl
+// Navegación de GymControl
 import { NavMain } from "@/components/nav-main"
 
 import {
@@ -19,7 +19,7 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
 
-// Secciones disponibles en GymControl
+// Secciones principales
 const data = {
   navMain: [
     {
@@ -45,11 +45,11 @@ const data = {
   ],
 }
 
-// Menú lateral de GymControl
+// Barra lateral fija en escritorio y adaptable a móvil
 export function AppSidebar({ ...props }) {
   return (
     <Sidebar collapsible="none" {...props}>
-      {/* Identidad de GymControl */}
+      {/* Logo y nombre de GymControl */}
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>

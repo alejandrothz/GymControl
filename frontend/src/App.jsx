@@ -193,7 +193,7 @@ function App() {
       <SidebarInset>
         <SiteHeader />
 
-        <main className="flex flex-col gap-6 p-6">
+        <main className="flex min-w-0 flex-col gap-4 p-3 sm:gap-6 sm:p-6">
           {/* Encabezado de la sección */}
           <div>
             <h1 className="text-2xl font-bold capitalize">
@@ -221,7 +221,7 @@ function App() {
           {/* INICIO: estadísticas de membresías */}
           {seccion === "inicio" && !cargando && !error && (
             <div className="space-y-5">
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
                 {[
                   ["Sin membresía", estadisticas["Sin membresía"]],
                   ["Vigentes", estadisticas["Vigente"]],
