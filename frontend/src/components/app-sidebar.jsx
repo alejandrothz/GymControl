@@ -48,7 +48,7 @@ const data = {
 // Menú lateral de GymControl
 export function AppSidebar({ ...props }) {
   return (
-    <Sidebar collapsible="offcanvas" {...props}>
+    <Sidebar collapsible="none" {...props}>
       {/* Identidad de GymControl */}
       <SidebarHeader>
         <SidebarMenu>
